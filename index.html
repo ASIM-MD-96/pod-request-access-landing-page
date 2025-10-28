@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="assets/png" size="32x32" href="./assets/favicon-32x32.png">
+    
+    <title>pod-request-access-landing-page</title>
+  </head>
+   <body class="bg-darkSlate">
+    <!-- GLOBAL CONTAINER -->
+    <div class="relative md:flex md:justify-between md:flex-row-reverse md:w-full overflow-y-hidden">
+      <div class="z-20 md:pt-12 md:px-10 absolute inset0 top-16 left-1/2 transform -translate-x-1/2 -translate-y-1/2 md:flex md:left-0 md:inset-auto md:transform-none">
+        <!-- PODCAST LOGO -->
+        <div class="flex-col lg:pl-20 mt-16 md:mt-0 xl:mt-12">
+        <img src="assets/desktop/logo.svg" alt="">
+
+          <!-- SMALL SCREEN ICONS SECTION -->
+           <div class="mt-20 md:hidden absolute top-80 px-7 flex justify-center space-x-6 md:relative">
+            <img src="assets/desktop/spotify.svg" alt="" class="w-14 h-4">
+            <img src="assets/desktop/apple-podcast.svg" alt="" class="w-14 h-4">
+            <img src="assets/desktop/google-podcasts.svg" alt="" class="w-14 h-4">
+            <img src="assets/desktop/pocket-casts.svg" alt="" class="w-14 h-4">
+          </div>
+       </div>
+      </div>
+      
+      <!-- SMALL SCREEN HEADER -->
+       <div class="z-20 absolute">
+      <div class="flex flex-col md:flex">
+      <h1 class="text-center pt-40 mt-10 text-green text-3xl font-chivo font-light uppercase md:hidden"> <span class="inline-block">publish your podcast</span>
+        <span class="text-white">everywhere.</span></h1>
+        <!-- TEXT CONTENT -->
+        <p class="mt-6 text-sm text-lightGray font-light font-chivo text-center md:hidden">
+         <span class="block">Upload your audio to Pod with a single click.</span> <span class="inlline-block">We’ll then distribute your podcast to Spotify,</span> <span class="block">Apple Podcasts, Google Podcasts, Pocket</span> Casts and more!
+        </p>
+      </div>
+      </div>
+      <!-- SMALL SCREEN BUTTON -->
+      <div class="absolute z-20 max-w-lg transform left-1/2 -translate-x-1/2 -translate-y-1/2 pt-10 space-y-4 mt-24  top-[25rem] md:hidden flex flex-col">
+
+        <input type="text" class="py-3 pr-20 px-6 rounded-full bg-slate placeholder-gray text-sm font-bold focus:outline-none" placeholder="Email address">
+
+        <button class="px-10 py-3 bg-green rounded-full text-darkSlate text-sm font-chivo font-bold hover:cursor-default hover:bg-lightGreen">Request access</button>
+      </div>
+    
+        <!-- HERO IMAGE FOR ALL SCREENS -->
+        <div class="relative">
+        <img src="assets/tablet/image-host.jpg" alt="" class="md:hidden h-screen z-10">
+        <div class="absolute inset-0 bg-darkSlate opacity-75 w-full md:hidden"></div>
+        <div class="hidden absolute inset-0 bg-darkSlate opacity-20  w-full md:block"></div>
+        <img src="assets/tablet/image-host.jpg" alt="" class="hidden md:block xl:hidden">
+        <img src="assets/desktop/image-host.jpg" alt="" class="hidden xl:flex mt-32">
+      </div>
+
+      <!-- MEDIUM SCREENS -->
+      <div class="absolute top-64 mt-2 left-0 bg-darkSlate max-w-2xl lg:pl-20 lg:max-w-3xl xl:max-w-4xl">
+
+        <!-- MEDIUM AND LARGE SCREEN HEADER -->
+         <div class="hidden md:flex flex-col mx-auto pt-20">
+          <h1 class="leading-[56px] text-5xl text-green font-light font-chivo uppercase pl-10 xl:text-[52px]">
+            publish your podcast <span class="text-white">evewhere.</span>
+          </h1>
+          <p class="hidden mt-8 text-lg text-lightGray font-light font-chivo pl-10 pb-4 md:flex text-left">
+         Upload your audio to Pod with a single click. We’ll <br>then distribute your podcast to Spotify,Apple<br> Podcasts, Google Podcasts, Pocket Casts and more!
+        </p>
+        </div>
+
+         <!-- LARGE SCREEN BUTTONS -->
+          <div class="hidden md:flex pl-10">
+             <input type="text" placeholder="Email address" class="relative focus:outline-none text-sm text-gray font-bold font-chivo bg-slate pl-8 px-60 py-4 rounded-full mt-10" 
+             />
+            <button class="absolute mt-11 right-56 text-sm font-bold text-darkSlate bg-green py-3 px-8 rounded-full md:right-48 lg:right-52 xl:right-72 xl:mr-12 hover:cursor-pointer hover:bg-lightGreen">Request access</button>
+          </div>
+          <!-- ICONS -->
+           <div class="hidden md:flex mt-14 justify-evenly pr-10 pb-1 xl:pr-52 ">
+            <img src="assets/desktop/spotify.svg" alt="">
+            <img src="assets/desktop/apple-podcast.svg" alt="">
+            <img src="assets/desktop/google-podcasts.svg" alt="">
+            <img src="assets/desktop/pocket-casts.svg" alt="">
+           </div>
+      </div>
+    </div>
+    <!-- FOOTER SECTION -->
+     <div class="hidden bg-darkSlate md:flex flex-col">
+      <!-- PATTERN -->
+       <div class="flex pl-10 pt-40 lg:pl-32 xl:pt-4 xl:absolute xl:-mt-16 xl:right-0">
+         <img src="assets/desktop/bg-pattern-dots.svg" alt="">
+       </div>
+       <div class="hidden xl:block py-20 bg-darkSlate"></div>
+     </div>
+  </body>
+</html>
